@@ -1,7 +1,8 @@
+import os
 import discord
 from discord.ext import commands
 
-TOKEN = "COLLE_TON_TOKEN_ICI"
+TOKEN = os.getenv("DISCORD_TOKEN")
 
 intents = discord.Intents.default()
 intents.message_content = True
@@ -16,8 +17,8 @@ async def on_ready():
 async def ping(ctx):
     await ctx.send("Pong 🏓")
 
-@bot.command()
-async def aide(ctx):
-    await ctx.send("Commandes : !ping, !aide")
-
 bot.run(TOKEN)
+
+.env
+__pycache__/
+
